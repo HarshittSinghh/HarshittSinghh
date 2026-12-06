@@ -214,11 +214,12 @@ My areas of interest include:
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HarshittSinghh&theme=highcontrast&hide_border=true&border_radius=5&card_width=800" alt="GitHub Streak">
+  <img src="https://streak-stats.demolab.com?user=HarshittSinghh&theme=radical&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshittSinghh&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=HarshittSinghh&show_icons=true&theme=radical&hide_border=true" height="180" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshittSinghh&layout=compact&theme=radical&hide_border=true&langs_count=8" height="180" alt="Top Languages"/>
 </p>
 
 <p align="center">
@@ -226,11 +227,12 @@ My areas of interest include:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshittSinghh&theme=github-compact&hide_border=true" alt="Contribution Graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshittSinghh&theme=github-compact&hide_border=true" alt="Contribution Graph"/>
 </p>
 
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HarshittSinghh&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies">
+  <img src="https://github-profile-trophy.vercel.app/?username=HarshittSinghh&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies"/>
 </p>
 
 ---
@@ -272,7 +274,7 @@ My areas of interest include:
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/HarshittSinghh/HarshittSinghh/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake">
+  <img src="https://raw.githubusercontent.com/HarshittSinghh/HarshittSinghh/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
 
 <p align="center">
