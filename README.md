@@ -222,13 +222,13 @@ My areas of interest include:
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HarshittSinghh&layout=compact&theme=radical&hide_border=true&langs_count=8" height="180" alt="Top Languages" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshittSinghh&theme=github-compact&hide_border=true" alt="Contribution Graph" />
 </p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=HarshittSinghh&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
-</p>
+</p> -->
 
 
 ---
@@ -269,9 +269,9 @@ My areas of interest include:
   <i>"Great software isn't just written. It's engineered."</i>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://raw.githubusercontent.com/HarshittSinghh/HarshittSinghh/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-</p>
+</p> -->
 
 <p align="center">
   ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
