@@ -1,95 +1,228 @@
-# 👋 Hi, I'm **Harshit Kumar Singh** (he/him)
+# 👋 Hi, I'm Harshit Kumar Singh
 
 <p align="center">
   <img src="https://media.giphy.com/media/ASd0Ukj0y3qMM/giphy.gif" alt="Hello" width="300">
 </p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=HarshittSinghh&style=for-the-badge&color=blueviolet" alt="Profile Views" />
-</div>
-
----
-
-## 🚀 About Me
-
-- 🎓 Pursuing **B.Tech** in Computer Science at **KIIT Bhubaneswar**, Odisha.  
-- 💡 Passionate about **Engineering, Programming, Science, and Technology**  
-- 🔭 Currently exploring **Flutter** and **Mobile App Development**  
-- 🌱 Learning **Backend Development** with **Node.js**, **Express.js**, and **MongoDB**  
-- 📫 Email me at: [harshit.kr.singh.work@gmail.com](mailto:harshit.kr.singh.work@gmail.com)  
-- ⚡ Fun Fact: **Still in my teens**—excited to grow and contribute to tech 🌱  
-
 <p align="center">
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Learning" width="300">
-</p>
-
----
-
-## 🛠️ Skills & Tech Stack
-
-- 💻 **Languages**: Java, C, Dart  
-- 🌐 **Web**: HTML, CSS, JavaScript, React, MERN Stack  
-- 📱 **Mobile**: Flutter  
-- 🔧 **Backend**: Node.js, Express.js  
-- 🗄️ **Databases**: MongoDB, SQL  
-- 🛠️ **Tools**: Firebase, GitHub, Postman, Photoshop, AutoCAD , GCP
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,firebase,github,html,css,js,react,mongodb,java,ps,express,mysql,c,nodejs&perline=5" alt="Skill Icons" width="600">
+  <a href="https://github.com/HarshittSinghh">
+    <img src="https://komarev.com/ghpvc/?username=HarshittSinghh&style=for-the-badge&color=blueviolet" alt="Profile Views">
   </a>
 </p>
 
 ---
 
-## 💼 Projects
+## 🚀 About Me
 
-- 💸 **Expense Tracker**  
-  React.js app that helps users monitor and visualize their spending patterns.
+- 🎓 Computer Science & Engineering graduate from **KIIT, Bhubaneswar**.
+- 💻 Focused on **Java Backend Development and Software Engineering**.
+- ☕ Building backend applications using **Java, Spring Boot, and Spring Security**.
+- 🗄️ Interested in database engineering, caching, and transaction management.
+- ☁️ Exploring cloud infrastructure, AWS, Docker, and DevOps.
+- 🧠 Strengthening my knowledge of Data Structures, Algorithms, Operating Systems, DBMS, and System Design.
+- 🔭 Long-term goal: Become a **Distributed Systems Engineer**, working on scalable services, databases, messaging systems, and high-performance backend infrastructure.
+- 📫 Email: [harshit.kr.singh.work@gmail.com](mailto:harshit.kr.singh.work@gmail.com)
 
-- 🏀 **SportsKart Landing Page**  
-  A responsive and modern landing page for SportsKart built using React.js.
-
-- 🩺 **HealthVista**  
-  A health & fitness app with features like AI symptom checker, BMI & heart rate calculator, sleep tracking, Google login, appointment manager, and nearby facility locator.
-
-- 👨‍⚕️ **MediMitra**  
-  A complete Flutter + Firebase app for managing patient records, secure logins with Google, AI-based health assistant, and integrated Google Maps for healthcare locations.
-
-- 💊 **Pharma Blog Website**  
-  User-friendly and visually clean blog site made with HTML, CSS, and JS.
-
-- 🐦 **Twitter Clone**  
-  A responsive clone of X (Twitter) using React.js and Firebase. Features real-time feed, Google sign-in, and Material-UI design.
-
-- 🎓 **Face Recognition Attendance System**  
-  AI-powered attendance system with portals for Admin (registration), Teachers (attendance via face recognition), and Students (view attendance). Built using Python and face_recognition library.
+<p align="center">
+  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer" width="300">
+</p>
 
 ---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python,c&perline=6" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,hibernate&perline=6" />
+</p>
+
+- Java Advanced Core
+- Spring Boot
+- Spring Security
+- Hibernate & JPA
+- JDBC
+- REST API Development
+- JWT Authentication
+- Role-Based Access Control
+- Node.js & Express.js
+
+### Databases & Caching
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=6" />
+</p>
+
+- PostgreSQL
+- MySQL
+- MongoDB
+- Redis
+- Database Transactions
+- Optimistic & Pessimistic Locking
+- Database Design
+
+### Cloud, DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,github,githubactions,linux,maven,postman&perline=7" />
+</p>
+
+- AWS EC2
+- Docker & Docker Compose
+- Git & GitHub
+- GitHub Actions
+- CI/CD Fundamentals
+- Maven
+- Postman
+- Render & Netlify
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,js&perline=6" />
+</p>
+
+- React.js
+- JavaScript
+- HTML5 & CSS3
+- Bootstrap
+
+### Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- SOLID Principles
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- System Design Fundamentals
+
+---
+
+## 💼 Professional Experience
+
+### API Fellow — Keploy
+**May 2025 – July 2025**
+
+**Tech Stack:** Node.js, Express.js, Jest, Postman, GitHub Actions
+
+- Developed and tested CRUD REST APIs using Node.js and Express.js.
+- Created Jest test suites achieving 100% test coverage.
+- Automated API testing workflows using GitHub Actions, reducing manual QA effort by approximately 40%.
+- Integrated OpenAPI specifications for structured API documentation.
+- Contributed to AI-driven API test automation workflows.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Evently — Event Ticket Booking Platform
+
+**Tech Stack:** Java, Spring Boot, React, PostgreSQL, Redis, Docker, Keycloak
+
+- Built a full-stack event ticketing platform supporting event management and ticket booking.
+- Implemented concurrency-safe ticket booking using Spring transactions and pessimistic database locking.
+- Used Redis caching with PostgreSQL fallback for efficient data retrieval.
+- Integrated Keycloak authentication and role-based access control.
+- Implemented QR-code ticket generation and validation.
+- Designed separate workflows for organizers, attendees, and event staff.
+
+### 2. RealEstateHub — Property Management Platform
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Docker, AWS EC2
+
+- Developed a full-stack real estate application for property management.
+- Implemented property creation, listing, deletion, and image handling.
+- Containerized frontend, backend, and database services using Docker Compose.
+- Published application images to Docker Hub.
+- Deployed the application on AWS EC2 using Docker Compose.
+
+### 3. Proctra — Online Coding Assessment Platform
+
+**Tech Stack:** Node.js, Express.js, MongoDB, Piston API, Render
+
+- Developed REST APIs for online coding assessments.
+- Implemented UUID-based assessment tokens with expiration and role-based access control.
+- Designed a two-server architecture separating assessment validation from code execution.
+- Integrated Piston API to execute Java, C++, C, and Python submissions.
+- Load-tested assessment workflows with approximately 20–30 concurrent users.
+
+### 4. AttendAI — Face Recognition Attendance System
+
+**Tech Stack:** Python, Node.js, MongoDB, PythonShell, Chart.js
+
+- Developed an AI-powered attendance management platform.
+- Integrated face recognition with a Node.js backend using PythonShell.
+- Implemented student registration through captured and uploaded images.
+- Stored attendance records in MongoDB.
+- Created dashboards with interactive attendance visualizations.
+
+### 5. MediMitra — Healthcare Management & Assistance App
+
+**Tech Stack:** Flutter, Firebase, Google Authentication, Google Maps, AI Integration
+
+- Developed a healthcare application using Flutter and Firebase.
+- Implemented secure user authentication with Google Sign-In.
+- Built patient record management functionality.
+- Integrated an AI-powered health assistant for health-related queries.
+- Integrated Google Maps to help users discover nearby healthcare facilities.
+- Designed an intuitive mobile interface for healthcare management.
+
+### 6. Twitter Clone — Social Media Platform
+
+**Tech Stack:** React.js, Firebase, Material UI, JavaScript
+
+- Developed a responsive social media application inspired by X (formerly Twitter).
+- Implemented Google authentication using Firebase.
+- Built a real-time social feed for displaying posts.
+- Integrated Firebase for backend services and real-time data synchronization.
+- Designed a responsive user interface using React.js and Material UI.
+
 
 
 ## 🏆 Honors & Achievements
 
-- 🥉 **2nd Runner-up** - **UP-Skill Mafia Hackathon** (MERN Stack)
-- 🥉 **3rd Position** - **Konnexweb Hackathon by KIIT Konnexions** (Web Development)
-- 🧠 **Gemini API Developer Competition** – Built **HealthVista**, a health app
-- ✅ **Qualified** - College-level round of **Smart India Hackathon 2024** (App Development)
-- 🥇 **1st Position** - **Decode & Dominate**, by School of Computer Science and Engineering (Web Dev)
+- 🥇 **1st Position** — Decode & Dominate Hackathon, School of Computer Science and Engineering, KIIT.
+- 🥈 **Runner-up** — UP-Skill Mafia Hackathon (MERN Stack).
+- 🥉 **3rd Position** — Konnexweb Hackathon, KIIT Konnexions.
+- 🧠 **Gemini API Developer Competition** — Developed HealthVista.
+- ✅ **Smart India Hackathon 2024** — Qualified for the college-level round.
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Current Learning & Career Goals
+
+I'm continuously working towards becoming a stronger backend and distributed systems engineer.
+
+My areas of interest include:
+
+- Advanced Java and JVM internals.
+- Spring Boot application architecture.
+- Spring Security and authentication systems.
+- Database internals and transaction management.
+- Redis caching and distributed caching.
+- Apache Kafka and event-driven architecture.
+- Microservices and distributed systems.
+- System Design and scalability.
+- Cloud infrastructure and DevOps.
+
+**Long-term vision:** Design and build reliable, scalable, high-performance distributed backend systems.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HarshittSinghh&theme=highcontrast&hide_border=true&border_radius=5&card_width=800" alt="GitHub Streak Stats">
+  <img src="https://streak-stats.demolab.com?user=HarshittSinghh&theme=highcontrast&hide_border=true&border_radius=5&card_width=800" alt="GitHub Streak">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshittSinghh&langs_count=10&theme=radical&hide_border=true&card_width=400&layout=pie" alt="Languages Pie Chart">
+  <img src="https://github-readme-stats.vercel.app/api?username=HarshittSinghh&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshittSinghh&langs_count=5&layout=compact&theme=radical&hide_border=true&card_width=400" alt="Compact Language Stats" width="400">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshittSinghh&langs_count=10&theme=radical&hide_border=true&layout=compact" alt="Top Languages">
 </p>
 
 <p align="center">
@@ -102,52 +235,46 @@
 
 ---
 
-## 📂 Most Used Languages
+## 📬 Connect With Me
 
- - 🖥️ **HTML** – Building intuitive UIs  <br/>
- - 🌐 **CSS** – Styling responsive designs  <br/>
- - ⚙️ **JavaScript** – Making pages dynamic  <br/>
- - 📱 **Dart** – Flutter for cross-platform apps  <br/>
- - 🗄️ **MongoDB & SQL** – Efficient data handling  <br/>
- - 💡 **Node.js & Express.js** – Backend APIs & servers
+<p align="center">
+  <a href="https://github.com/HarshittSinghh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/harshit-kumar-singh-46511022b">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.instagram.com/HarshittSinghh">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://twitter.com/Harshitt_Singhh">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
+  </a>
+</p>
+
+---
+
+## ⚡ A Little More About Me
+
+- 💡 I enjoy understanding how software systems work internally.
+- 🧩 Interested in solving engineering problems through code.
+- 🏗️ I like building backend projects that involve real-world engineering challenges.
+- 🌱 Always learning, experimenting, and improving.
 
 <p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" width="400">
 </p>
 
-
 ---
-
-## 📬 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/HarshittSinghh">
-    <img src="https://img.shields.io/badge/Github-white?style=for-the-badge&logo=Github&logoColor=black" alt="GitHub">
-  </a>
-  <a href="https://www.instagram.com/HarshittSinghh">
-    <img src="https://img.shields.io/badge/Instagram-purple?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://twitter.com/Harshitt_Singhh">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>
-  <a href="https://www.linkedin.com/in/harshit-kumar-singh-46511022b">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
-
----
-
-## 😄 Pronouns
-- **He/Him**
-
----
-
-✨ *This README represents my journey, growth, and passion. Thanks for visiting! Feel free to connect.*  
-
-<p align="center">
-  <img src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" alt="Developer Life">
+  <i>"Great software isn't just written. It's engineered."</i>
 </p>
 
 <p align="center">
-  <img width="1000" src="assets/github-snake.svg" alt="GitHub Snake Contribution Animation">
+  <img width="100%" src="https://raw.githubusercontent.com/HarshittSinghh/HarshittSinghh/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake">
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
 </p>
